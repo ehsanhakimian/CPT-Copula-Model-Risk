@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+sector_etf_frozen_panel/
+12_ETF_Daily_Panel/
+12_ETF_Daily_Panel.zip
+04_Real_Market_Data/**/*.csv
+04_Real_Market_Data/*.csv

@@ -1,0 +1,2 @@
+n_perturbations,corr_exact_vs_linearized,median_linearization_abs_error,corr_abs_value_change_vs_influence_score,corr_abs_value_change_vs_exact_discrepancy
+30,0.9888784356742486,0.0005655247565472881,0.5110625233634528,0.32104810496738245

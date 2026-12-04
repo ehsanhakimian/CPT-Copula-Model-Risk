@@ -1,0 +1,21 @@
+{
+  "tickers": [
+    "XLB",
+    "XLE",
+    "XLF",
+    "XLI",
+    "XLK",
+    "XLP",
+    "XLU",
+    "XLV",
+    "XLY"
+  ],
+  "requested_start": "1999-01-01",
+  "requested_end_exclusive": "2026-11-01",
+  "first_common_price_date": "1999-01-04",
+  "last_common_price_date": "2026-10-30",
+  "n_price_rows": 7000,
+  "n_return_rows": 6999,
+  "source": "Yahoo Finance via yfinance; auto_adjust=True",
+  "note": "Freeze these files before model selection; do not refresh after seeing test results."
+}
